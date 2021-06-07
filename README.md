@@ -1,5 +1,8 @@
 ### ptdr t ki
 
+<!-- <img src="https://img.shields.io/static/v1?label=1&message=test&color=red">&nbsp; -->
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x36D76289&hide=PHP&theme=dark" />&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api?username=0x36D76289&&show_icons=true&line_height=27&v=5&theme=dark&hide=contribs,issues" alt="0x36D76289's GitHub Stats" />
 <!--
 **0x36D76289/0x36D76289** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
