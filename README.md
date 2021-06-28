@@ -1,4 +1,4 @@
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x36D76289&hide=PHP&line_height=30&theme" />&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x36D76289&hide=PHP&theme" />&nbsp;&nbsp;
 <img src="https://github-readme-stats.vercel.app/api?username=0x36D76289&&show_icons=true&line_height=30&v=5&theme&hide=contribs,issues" alt="0x36D76289's GitHub Stats" />  
 
 <img src="https://img.shields.io/badge/-VS%20Code-007ACC?label=%20&logo=Visual%20Studio%20Code&labelColor=white&logoColor=007ACC&style=for-the-badge&logoWidth=15">&nbsp;
