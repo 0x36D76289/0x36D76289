@@ -4,7 +4,7 @@ As a computer science student, I code in my spare time when it's not for pointle
 
 #### >_ About me?
   
-- 🎈 I use : `.c` `.java` `.html` `.css` `.py`
+- 🎈 I use : `.py` `.c` `.java` `.html` `.css` 
 - 🧡 I use : `Visual Studio Code` `Sublime Text` `wsl` `IntelliJ IDEA`
 - 📫 Twitter : [0x36D76289](https://twitter.com/0x36D76289)
 - 🎲 Discord : 0x36D76289
