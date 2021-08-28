@@ -9,8 +9,5 @@ As a computer science student, I code in my spare time when it's not for pointle
 - 📫 Twitter : [0x36D76289](https://twitter.com/0x36D76289)
 - 🎲 Discord : 0x36D76289
 
-## >_ Spotify Playing 🎶
-![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=21d5krzw7xcroul4a5xkgf3aa&cover_image=true&theme=novatorem)
-
 ## >_ Stats
 <img align="left" alt="0x36D76289's GitHub Stats" src="https://github-readme-stats-khroners.vercel.app/api?username=0x36D76289&show_icons=true&theme=radical&hide_border=true" />
