@@ -10,4 +10,4 @@ As a computer science student, I code in my spare time when it's not for pointle
 - 🎲 Discord : 0x36D76289
 
 ## >_ Stats
-<img align="left" alt="0x36D76289's GitHub Stats" src="https://github-readme-stats-khroners.vercel.app/api?username=0x36D76289&show_icons=true&theme=radical&hide_border=true" />
+<img align="left" alt="0x36D76289 GitHub Stats" src="https://github-readme-stats-khroners.vercel.app/api?username=0x36D76289&show_icons=true&theme=radical&hide_border=true" />
