@@ -6,8 +6,10 @@ As a computer science student, I code in my spare time when it's not for pointle
   
 - 🎈 I use : `.py` `.c` `.java` <strike>`.js`</strike> `.html` `.css` 
 - 🧡 I use : `Visual Studio Code` `Sublime Text` `Vim`
-- 📫 Twitter : [0x36D76289](https://twitter.com/0x36D76289)
-- 🎲 Discord : 0x36D76289
 
-## >_ Stats
-<img align="left" alt="0x36D76289 GitHub Stats" src="https://github-readme-stats-khroners.vercel.app/api?username=0x36D76289&show_icons=true&theme=radical&hide_border=true" />
+![discord](0x36D76289)
+
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=0x36D76289&show_icons=true&theme=radical)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=0x36D76289&layout=compact)](https://github.com/0x36D76289/github-readme-stats)
+
