@@ -1,7 +1,7 @@
 <p align='center'>
     <b>>_ Hi 👋, I'm 0x36D76289</b><br>
     <a href="https://discord.com">Discord</a> |
-    <a href="https://twitter.com/home">Twitter</a>
+    <a href="https://twitter.com/0x36D76289">Twitter</a>
 </p>
 
 <p>&nbsp;</p>
