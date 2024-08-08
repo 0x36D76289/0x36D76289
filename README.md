@@ -1,46 +1,7 @@
-<h1 align="left">Miaoooooou</h1>
 
-### I'm a student in computer science
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/0x36D76289/count.svg?"  />
-</div>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,ipfs,linux,docker,vim,md,c,cpp,bash,lua,py,rust,discord,bots" />
-  </a>
-</p>
-
-### A little more about me...
-
-```cpp
-#include <iostream>
-#include <string>
-#include <vector>
-
-struct Profile {
-    std::vector<std::string> pronouns;
-    std::vector<std::string> code;
-    
-    std::vector<std::string> askMeAbout;
-    std::string currentFocus;
-    std::string funFact;
-};
-
-int main() {
-    Profile 0x36D76289 = {
-        {"He", "Him"},
-        {"C", "C++", "Python", "Bash", "Rust"},
-        {"low level programming", "tech", "linux", "movies"},
-        "No Focus point at this time",
-        "A successful program is one that is repeated 3 times."
-    };
-    return 0;
-}
-```
-
-### A little more about my github [stats](https://codestats.net/users/0x36D76289)...
+<picture>
+  <img src="/github-metrics.svg" alt="Metrics">
+</picture>
 
 <div align="center">
   <picture>
@@ -50,8 +11,24 @@ int main() {
   </picture>
 </div>
 
+---
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=0x36D76289&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=0x36D76289&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5&date_format=j/n[/Y]&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0x36D76289&theme=tokyo-night" height="280" alt="streak graph"  />
+  <img src="https://skillicons.dev/icons?i=c" alt="C" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" />
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=bash" alt="Bash" />
+  <img src="https://skillicons.dev/icons?i=rust" alt="Rust" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=lua" alt="Lua" />
+  <img src="https://skillicons.dev/icons?i=ruby" alt="Ruby" />
 </div>
+
+---
+
+<div align="center">
+  <img src="https://profile-counter.glitch.me/0x36D76289/count.svg?"  />
+</div>
+
