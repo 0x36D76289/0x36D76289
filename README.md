@@ -2,7 +2,7 @@
 
 <p>
   <img
-    src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=18&duration=3000&color=FFFFFF&center=true&vCenter=true&width=760&height=50&lines=Qui+suis-je+%3F;0x36D76289+%2F;Cypherpunk+%C2%B7+Systems+%C2%B7+Security;42+Earth+student"
+    src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=18&duration=3000&color=FFFFFF&center=true&vCenter=true&width=760&height=50&lines=Qui+suis-je+%3F;0x36D76289;Cypherpunk+%C2%B7+Systems+%C2%B7+Security;42+Earth+student"
     alt="Identity"
   >
 </p>
@@ -11,7 +11,7 @@
 
 [![PGP](https://img.shields.io/badge/PGP-0000000000000000-blue?style=flat-square&logo=gnu-privacy-guard)](https://keys.openpgp.org)
 [![42](https://img.shields.io/badge/42-Earth-000000?style=flat-square&logo=42)](https://github.com/0x36D76289)
-[![Mail](https://img.shields.io/badge/mail-private-6D4AFF?style=flat-square&logo=mail)](mailto:0x36D76289@users.noreply.github.com)
+[![Mail](https://img.shields.io/badge/mail-private-6D4AFF?style=flat-square&logo=mail)](https://proton.me/mail)
 [![Location](https://img.shields.io/badge/Earth-Earth-blue?style=flat-square)](https://en.wikipedia.org/wiki/Earth)
 
 <p>
@@ -84,7 +84,7 @@ tools        GDB · Ghidra · Wireshark · nmap
 ## contact
 
 ```text
-email     0x36D76289@users.noreply.github.com  (PGP preferred)
+email     private (PGP preferred)
 pgp       0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
 ```
 
