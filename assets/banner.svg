@@ -30,7 +30,7 @@
   <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
   <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
   <circle cx="64" cy="22" r="6" fill="#27c93f"/>
-  <text x="450" y="27" text-anchor="middle" class="mono dim" font-size="13">0x36D76289@localhost: ~</text>
+  <text x="450" y="27" text-anchor="middle" class="mono dim" font-size="13">0x36D76289@nexus: ~</text>
 
   <!-- identity -->
   <text x="48" y="104" class="mono" font-size="54" font-weight="700" fill="url(#fade)">0x36D76289</text>
@@ -38,15 +38,14 @@
 
   <!-- terminal lines -->
   <g class="mono" font-size="15">
-    <text x="50" y="176" class="line l1"><tspan fill="#39ff88">$</tspan><tspan class="txt"> cargo run --release --bin kfs</tspan></text>
+    <text x="50" y="176" class="line l1"><tspan fill="#39ff88">$</tspan><tspan class="txt"> cargo run --release --bin kernel</tspan></text>
     <text x="50" y="200" class="line l2 dim">[  0.000000] GDT loaded · IDT loaded · paging enabled</text>
     <text x="50" y="224" class="line l3"><tspan fill="#39ff88">$</tspan><tspan class="cursor txt"> █</tspan></text>
   </g>
 
-  <!-- hex fingerprint -->
+  <!-- hex signature -->
   <g class="mono dim" font-size="12" text-anchor="end">
-    <text x="860" y="84">0000 0000 0000 0000</text>
-    <text x="860" y="102">0000 0000 0000 0000</text>
-    <text x="860" y="120">0000 0000</text>
+    <text x="860" y="84">0x36D76289</text>
+    <text x="860" y="102">multiboot2 magic</text>
   </g>
 </svg>

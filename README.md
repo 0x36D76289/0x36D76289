@@ -4,11 +4,6 @@
 
 <br>
 
-[![PGP](https://img.shields.io/badge/PGP-0000000000000000-39ff88?style=for-the-badge&logo=gnuprivacyguard&logoColor=white&labelColor=0a0d0a)](https://keys.openpgp.org/search?q=0000000000000000000000000000000000000000)
-[![school](https://img.shields.io/badge/42-Earth-ffffff?style=for-the-badge&logo=42&logoColor=white&labelColor=0a0d0a)](https://42.fr)
-[![Proton](https://img.shields.io/badge/mail-private-6D4AFF?style=for-the-badge&logo=mail&logoColor=white&labelColor=0a0d0a)](#-contact)
-[![Location](https://img.shields.io/badge/Earth-Earth-00d1ff?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0a0d0a)](https://en.wikipedia.org/wiki/Earth)
-
 <img src="./assets/coding.gif" alt="Coding" width="480">
 
 </div>
@@ -17,28 +12,24 @@
 
 ```sh
 $ grep 0x36D76289 /etc/passwd
-0x36D76289:x:42:42:cypherpunk geek who loves code:/home/0x36D76289:/bin/zsh
+0x36D76289:x:1000:1000:cypherpunk geek who loves code:/home/0x36D76289:/bin/zsh
 ```
 
-Student at **[school](https://42.fr)**, into low-level programming, security tooling, and systems
-projects that require understanding what really happens under the hood.
+Into low-level programming, security tooling, and systems projects that require understanding
+what really happens under the hood.
 
-- 🦀 currently hacking on **[kfs](https://github.com/0x36D76289/kfs)**, a kernel from scratch in Rust
+- 🦀 writing a hobby kernel in Rust
 - 🔬 interested in binary analysis, ELF internals, and network protocols
-- 🔐 privacy first: PGP preferred, see [contact](#-contact)
+- 🔐 privacy first
 
 ## `$ ls ~/projects`
 
-| project | what | stack |
-| --- | --- | --- |
-| [**kfs**](https://github.com/0x36D76289/kfs) | kernel from scratch: GDT, IDT, paging, memory management | `Rust` `x86 ASM` |
-| [**woody_woodpacker**](https://github.com/0x36D76289/woody_woodpacker) | ELF binary packer: code injection and encryption | `C` `ELF` |
-| [**malloc**](https://github.com/0x36D76289/malloc) | libc malloc reimplementation | `C` |
-| [**ft_ping**](https://github.com/0x36D76289/ft_ping) | raw socket ping reimplementation with ICMP | `C` `sockets` |
-| [**ft_otp**](https://github.com/0x36D76289/ft_otp) | TOTP/HOTP implementation (RFC 4226 / 6238) | `C` |
-| [**minishell**](https://github.com/0x36D76289/minishell) | POSIX shell with pipes and redirections | `C` |
-| [**Arachnida**](https://github.com/0x36D76289/Arachnida) | web scraper and metadata extractor (OSINT) | `Python` |
-| [**ft_transcendence**](https://github.com/0x36D76289/ft_transcendence) | fullstack web platform: Pong, 2FA, tournaments | `Django` `React` `Docker` |
+| project | stack |
+| --- | --- |
+| [**world-atlas**](https://github.com/0x36D76289/world-atlas) | `TypeScript` |
+| [**dpm-customizer**](https://github.com/0x36D76289/dpm-customizer) | `JavaScript` |
+| [**i3-config**](https://github.com/0x36D76289/i3-config) | `Python` |
+| [**vscode-theme**](https://github.com/0x36D76289/vscode-theme) | `JSON` |
 
 <sub>all repositories → [github.com/0x36D76289?tab=repositories](https://github.com/0x36D76289?tab=repositories)</sub>
 
@@ -53,7 +44,7 @@ projects that require understanding what really happens under the hood.
 </div>
 
 ```text
-security     OSINT · binary analysis · network protocols · ELF
+security     binary analysis · network protocols · ELF
 systems      memory management · kernel dev · sockets · IPC · x86 ASM
 tools        GDB · Ghidra · Wireshark · nmap · QEMU
 ```
@@ -78,13 +69,5 @@ tools        GDB · Ghidra · Wireshark · nmap · QEMU
 </picture>
 
 </div>
-
-## `$ gpg --fingerprint` <a id="-contact"></a>
-
-```text
-email     private, ask for it (PGP preferred)
-pgp       0000 0000 0000 0000 513E  BCE7 32A9 148D 0000 0000
-keyserver https://keys.openpgp.org
-```
 
 <div align="center"><sub>stats regenerated daily by GitHub Actions</sub></div>
