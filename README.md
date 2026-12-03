@@ -12,7 +12,7 @@
 
 ```sh
 $ grep 0x36D76289 /etc/passwd
-0x36D76289:x:1000:1000:cypherpunk geek who loves code:/home/0x36D76289:/bin/zsh
+0x36D76289:x:1000:1000:systems tinkerer:/home/0x36D76289:/bin/zsh
 ```
 
 Into low-level programming, security tooling, and systems projects that require understanding
